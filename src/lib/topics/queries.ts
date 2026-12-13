@@ -48,7 +48,10 @@ export async function updateTopic(id: number, data: Partial<NewTopic>): Promise<
 }
 
 export async function deleteTopic(id: number): Promise<void> {
-  await db.delete(topics).where(eq(topics.id, id))
+  await db.batch([
+    db.delete(resourceTopics).where(eq(resourceTopics.topicId, id)),
+    db.delete(topics).where(eq(topics.id, id)),
+  ])
 }
 
 export function slugify(name: string): string {
