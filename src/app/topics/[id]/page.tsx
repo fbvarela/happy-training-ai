@@ -61,7 +61,8 @@ export default async function TopicDetailPage({ params }: { params: Promise<{ id
           >
             <TopicIcon size={22} />
           </span>
-          <div style={{ flex: 1, minWidth: 0 }}>
+          {/* Grows to 100% on a phone so the stat columns wrap under it. */}
+          <div style={{ flex: '1 1 160px', minWidth: 0 }}>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.64rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
               Course progress
             </div>

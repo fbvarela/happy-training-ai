@@ -286,7 +286,7 @@ function MainPanel({
   return (
     <div className="course-lesson-panel">
       {/* Header */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '18px' }}>
+      <div className="course-lesson-head" style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '18px' }}>
         <TypeGlyph type={element.type} size={17} style={{ color: 'var(--bark)', opacity: 0.55, flexShrink: 0 }} />
         {editing ? (
           <span style={{ flex: 1, fontSize: '1rem', fontWeight: 600, color: 'var(--text-muted)' }}>Editing…</span>

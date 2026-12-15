@@ -64,7 +64,7 @@ export default async function ResourcesPage({
         <>
           <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '16px', gap: '12px', alignItems: 'center', flexWrap: 'wrap' }}>
             <ResourceSearch current={search ?? ''} />
-            <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexShrink: 0 }}>
+            <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexShrink: 0, flexWrap: 'wrap' }}>
               <TopicFilter current={topicId} topics={topics} />
               <SortSelect current={sort} />
             </div>
@@ -101,7 +101,7 @@ export default async function ResourcesPage({
                         </div>
                       )}
                     </div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0, flexWrap: 'wrap', justifyContent: 'flex-end' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 1, minWidth: 0, flexWrap: 'wrap', justifyContent: 'flex-end' }}>
                       {r.topics.slice(0, 2).map((t) => {
                         const TopicIcon = getTopicIcon(t.icon)
                         return (

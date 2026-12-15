@@ -59,7 +59,7 @@ export default async function HomePage() {
             </div>
 
             {inProgress && (
-              <div className="spotlight-card" style={{ flex: '0 1 300px', minWidth: 260 }}>
+              <div className="spotlight-card" style={{ flex: '0 1 300px', minWidth: 'min(260px, 100%)' }}>
                 <div className="label">Continue learning</div>
                 <div className="value" style={{ margin: '8px 0 14px' }}>
                   {inProgress.name}
@@ -110,7 +110,7 @@ export default async function HomePage() {
         </div>
 
         {courseList.length === 0 ? (
-          <div className="empty-state" style={{ textAlign: 'left', display: 'flex', alignItems: 'center', gap: '14px' }}>
+          <div className="empty-state" style={{ textAlign: 'left', display: 'flex', alignItems: 'center', gap: '14px', flexWrap: 'wrap' }}>
             <div className="empty-state-icon" style={{ margin: 0 }}>
               <LayoutList size={24} />
             </div>
