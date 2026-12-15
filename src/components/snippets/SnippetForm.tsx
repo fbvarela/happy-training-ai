@@ -55,7 +55,7 @@ export function SnippetForm({ snippet }: SnippetFormProps) {
 
   return (
     <form onSubmit={handleSubmit} style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '18px' }}>
-      <div className={formatExpanded ? 'grid grid-cols-[1fr_180px] gap-[14px]' : undefined}>
+      <div className={formatExpanded ? 'grid grid-cols-1 sm:grid-cols-[1fr_180px] gap-[14px]' : undefined}>
         <div className="field" style={{ margin: 0 }}>
           <label className="input-label" htmlFor="title">Title *</label>
           <input

@@ -75,7 +75,7 @@ export function RepoChat({ repoId }: { repoId: number }) {
 
   return (
     <div className="hf-card">
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
+      <div className="hf-card-header" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
         <h2 className="hf-card-title" style={{ display: 'flex', alignItems: 'center', gap: '8px', margin: 0 }}>
           <MessageSquare size={16} />
           Ask about this repo

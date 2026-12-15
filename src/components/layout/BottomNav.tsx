@@ -31,7 +31,7 @@ export function BottomNav({ user, authSlot }: BottomNavProps) {
           <span className="logo-tile">
             <GraduationCap size={16} />
           </span>
-          Happy Training
+          <span className="nav-mobile-logo-text">Happy Training</span>
         </Link>
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
           {authSlot}

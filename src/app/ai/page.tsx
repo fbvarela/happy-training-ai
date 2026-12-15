@@ -51,7 +51,8 @@ export default async function AIPage() {
             <div className="icon-tile">
               <Code2 size={22} />
             </div>
-            <div style={{ flex: 1, minWidth: 0 }}>
+            {/* Grows to 100% on a phone so the button wraps under the text. */}
+            <div style={{ flex: '1 1 200px', minWidth: 0 }}>
               <div style={{ fontWeight: 700, color: 'var(--bark)', fontSize: '0.95rem' }}>Snippet Explanations</div>
               <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: '4px 0 0' }}>
                 Open any note and click <strong>Explain with AI</strong> to get a step-by-step walkthrough.
@@ -132,8 +133,8 @@ async function TopicLoader({ topicId }: { topicId: number }) {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-        <TopicIcon size={15} style={{ color: 'var(--leaf)', opacity: 0.8 }} />
-        <span style={{ fontWeight: 500, fontSize: '0.9rem' }}>{topic.name}</span>
+        <TopicIcon size={15} style={{ color: 'var(--leaf)', opacity: 0.8, flexShrink: 0 }} />
+        <span style={{ fontWeight: 500, fontSize: '0.9rem', flex: '1 1 auto', minWidth: 0 }}>{topic.name}</span>
         <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>({topicResources.length} resources)</span>
       </div>
       <TopicSynthesis topic={topic} resources={topicResources} />
